@@ -1,0 +1,23 @@
+{
+  "name": "crmapp",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run build --workspace @crmapp/shared && concurrently \"npm run dev --workspace @crmapp/api\" \"npm run dev --workspace @crmapp/web\"",
+    "build": "npm run build --workspace @crmapp/shared && npm run build --workspace @crmapp/api && npm run build --workspace @crmapp/web",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "seed": "npm run seed --workspace @crmapp/api",
+    "db:migrate": "npm run db:migrate --workspace @crmapp/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

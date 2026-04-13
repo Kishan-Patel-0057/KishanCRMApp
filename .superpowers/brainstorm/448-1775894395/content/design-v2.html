@@ -1,0 +1,62 @@
+<h2>Updated — Actions Column</h2>
+<p class="subtitle">Deactivate toggle + Edit + Delete — all in the table row</p>
+
+<div class="mockup">
+  <div class="mockup-header">Users Table — Updated Actions</div>
+  <div class="mockup-body" style="background:#F5F4F7;padding:1.25rem;border-radius:0 0 10px 10px;">
+    <div style="background:white;border-radius:14px;padding:1rem;border:1px solid #E2DFF0;">
+      <!-- Header -->
+      <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1.8fr;gap:8px;padding-bottom:8px;border-bottom:1px solid #E2DFF0;margin-bottom:8px;">
+        <div style="font-size:0.65rem;font-weight:700;color:#6B6480;text-transform:uppercase;">Full Name</div>
+        <div style="font-size:0.65rem;font-weight:700;color:#6B6480;text-transform:uppercase;">Email</div>
+        <div style="font-size:0.65rem;font-weight:700;color:#6B6480;text-transform:uppercase;">Role</div>
+        <div style="font-size:0.65rem;font-weight:700;color:#6B6480;text-transform:uppercase;">Status</div>
+        <div style="font-size:0.65rem;font-weight:700;color:#6B6480;text-transform:uppercase;">Actions</div>
+      </div>
+
+      <!-- Row 1 — Active user -->
+      <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1.8fr;gap:8px;padding:8px 0;border-bottom:1px solid #F5F4F7;align-items:center;">
+        <div style="font-size:0.78rem;font-weight:600;color:#1A1726;">Ava Sales Admin</div>
+        <div style="font-size:0.75rem;color:#6B6480;">admin@crmapp.local</div>
+        <div style="font-size:0.7rem;font-weight:600;background:linear-gradient(135deg,#F07220,#3B7EC8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Admin</div>
+        <div><span style="background:#E8F8F0;color:#1A9E6E;border-radius:999px;padding:2px 8px;font-size:0.68rem;font-weight:600;">Active</span></div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <!-- Deactivate toggle (ON = active) -->
+          <div title="Deactivate" style="width:32px;height:18px;background:linear-gradient(135deg,#3B7EC8,#7B3EA0);border-radius:999px;position:relative;cursor:pointer;flex-shrink:0;">
+            <div style="width:12px;height:12px;background:white;border-radius:50%;position:absolute;top:3px;right:3px;"></div>
+          </div>
+          <div style="background:#EBF3FC;color:#3B7EC8;border-radius:6px;padding:3px 7px;font-size:0.65rem;font-weight:600;cursor:pointer;">Edit</div>
+          <div style="background:#FDE8EA;color:#E83A4A;border-radius:6px;padding:3px 7px;font-size:0.65rem;font-weight:600;cursor:pointer;">Delete</div>
+        </div>
+      </div>
+
+      <!-- Row 2 — Inactive user -->
+      <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1.8fr;gap:8px;padding:8px 0;align-items:center;opacity:0.7;">
+        <div style="font-size:0.78rem;font-weight:600;color:#1A1726;">Rohit Sales Rep</div>
+        <div style="font-size:0.75rem;color:#6B6480;">rep@crmapp.local</div>
+        <div style="font-size:0.7rem;font-weight:600;color:#3B7EC8;">Sales Rep</div>
+        <div><span style="background:#FEF3E8;color:#F07220;border-radius:999px;padding:2px 8px;font-size:0.68rem;font-weight:600;">Inactive</span></div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <!-- Activate toggle (OFF = inactive) -->
+          <div title="Activate" style="width:32px;height:18px;background:#E2DFF0;border-radius:999px;position:relative;cursor:pointer;flex-shrink:0;">
+            <div style="width:12px;height:12px;background:white;border-radius:50%;position:absolute;top:3px;left:3px;box-shadow:0 1px 3px rgba(0,0,0,0.2);"></div>
+          </div>
+          <div style="background:#EBF3FC;color:#3B7EC8;border-radius:6px;padding:3px 7px;font-size:0.65rem;font-weight:600;cursor:pointer;">Edit</div>
+          <div style="background:#FDE8EA;color:#E83A4A;border-radius:6px;padding:3px 7px;font-size:0.65rem;font-weight:600;cursor:pointer;">Delete</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:1.5rem;">
+  <h3>Behaviour</h3>
+  <ul style="color:var(--text);line-height:2;font-size:0.9rem;">
+    <li><strong>Toggle (blue = active, grey = inactive)</strong> — instantly flips active status, no confirmation needed</li>
+    <li><strong>Edit</strong> — opens modal to change name, email, role</li>
+    <li><strong>Delete</strong> — opens confirmation modal, permanently removes user</li>
+    <li>Inactive rows are slightly dimmed to visually indicate disabled state</li>
+  </ul>
+</div>
+
+<p class="subtitle" style="margin-top:1rem">Does this look good? Confirm in the terminal to proceed to the spec.</p>

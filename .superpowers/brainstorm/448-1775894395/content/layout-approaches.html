@@ -1,0 +1,137 @@
+<h2>User Management — Layout Options</h2>
+<p class="subtitle">Three approaches for how the page is structured</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="slideover" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#F5F4F7;padding:1rem;border-radius:10px 10px 0 0;">
+      <div style="display:flex;gap:8px;height:180px;position:relative;overflow:hidden;">
+        <!-- Main table area -->
+        <div style="flex:1;background:#fff;border-radius:10px;padding:10px;border:1px solid #E2DFF0;">
+          <div style="font-size:0.65rem;font-weight:700;color:#1A1726;margin-bottom:8px;">Users</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:6px;">
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:4px;">
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#3B7EC820;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:4px;">
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;">
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+          </div>
+        </div>
+        <!-- Slide-over panel -->
+        <div style="width:130px;background:#fff;border-radius:10px;padding:10px;border:1px solid #3B7EC840;box-shadow:-4px 0 16px rgba(59,126,200,0.12);">
+          <div style="font-size:0.6rem;font-weight:700;color:#3B7EC8;margin-bottom:8px;">Edit User</div>
+          <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:4px;"></div>
+          <div style="height:14px;background:#F5F4F7;border-radius:5px;margin-bottom:6px;"></div>
+          <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:4px;"></div>
+          <div style="height:14px;background:#F5F4F7;border-radius:5px;margin-bottom:6px;"></div>
+          <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:4px;"></div>
+          <div style="height:14px;background:#F5F4F7;border-radius:5px;margin-bottom:10px;"></div>
+          <div style="height:20px;background:linear-gradient(135deg,#3B7EC8,#2A5F99);border-radius:8px;"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Slide-over Panel</h3>
+      <p>Full-width table. Edit/Create slides in from the right. Clean — list and form never compete for space.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="modal" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#F5F4F7;padding:1rem;border-radius:10px 10px 0 0;position:relative;">
+      <div style="height:180px;position:relative;overflow:hidden;">
+        <!-- Background table (dimmed) -->
+        <div style="background:#fff;border-radius:10px;padding:10px;border:1px solid #E2DFF0;opacity:0.35;position:absolute;inset:0;">
+          <div style="font-size:0.65rem;font-weight:700;color:#1A1726;margin-bottom:8px;">Users</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:6px;">
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:4px;">
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+          </div>
+        </div>
+        <!-- Modal overlay -->
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+          <div style="background:#fff;border-radius:14px;padding:14px;width:170px;box-shadow:0 8px 32px rgba(26,23,38,0.18);border:1px solid #E2DFF0;">
+            <div style="font-size:0.6rem;font-weight:700;color:#1A1726;margin-bottom:8px;">Create User</div>
+            <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:3px;"></div>
+            <div style="height:12px;background:#F5F4F7;border-radius:5px;margin-bottom:5px;"></div>
+            <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:3px;"></div>
+            <div style="height:12px;background:#F5F4F7;border-radius:5px;margin-bottom:5px;"></div>
+            <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:3px;"></div>
+            <div style="height:12px;background:#F5F4F7;border-radius:5px;margin-bottom:8px;"></div>
+            <div style="display:flex;gap:4px;">
+              <div style="flex:1;height:18px;background:#F5F4F7;border-radius:6px;border:1px solid #E2DFF0;"></div>
+              <div style="flex:1;height:18px;background:linear-gradient(135deg,#3B7EC8,#2A5F99);border-radius:6px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Modal Dialog</h3>
+      <p>Table in background, centered modal for Create/Edit. Focused and intentional — great for short forms.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="split" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#F5F4F7;padding:1rem;border-radius:10px 10px 0 0;">
+      <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:8px;height:180px;">
+        <!-- Table -->
+        <div style="background:#fff;border-radius:10px;padding:10px;border:1px solid #E2DFF0;">
+          <div style="font-size:0.6rem;font-weight:700;color:#1A1726;margin-bottom:8px;">Users</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:5px;">
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+            <div style="height:6px;background:#E2DFF0;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:4px;">
+            <div style="height:5px;background:#3B7EC820;border-radius:3px;"></div>
+            <div style="height:5px;background:#3B7EC820;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:4px;">
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+            <div style="height:5px;background:#F5F4F7;border-radius:3px;"></div>
+          </div>
+        </div>
+        <!-- Form panel -->
+        <div style="background:#fff;border-radius:10px;padding:10px;border:1px solid #E2DFF0;">
+          <div style="font-size:0.6rem;font-weight:700;color:#1A1726;margin-bottom:8px;">Create User</div>
+          <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:3px;"></div>
+          <div style="height:12px;background:#F5F4F7;border-radius:5px;margin-bottom:5px;"></div>
+          <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:3px;"></div>
+          <div style="height:12px;background:#F5F4F7;border-radius:5px;margin-bottom:5px;"></div>
+          <div style="height:5px;background:#EBF3FC;border-radius:3px;margin-bottom:3px;"></div>
+          <div style="height:12px;background:#F5F4F7;border-radius:5px;margin-bottom:8px;"></div>
+          <div style="height:18px;background:linear-gradient(135deg,#3B7EC8,#2A5F99);border-radius:6px;"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Split Layout</h3>
+      <p>Table on left, form panel on right — always visible. Matches the existing entity pages pattern in the app.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:1.5rem">Click your favourite and let me know in the terminal.</p>
